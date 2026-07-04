@@ -1,0 +1,6 @@
+{
+  "name": "BrightSmile Dental Care",
+  "description": "Premium, human-crafted dental clinic website in India, offering state-of-the-art general, cosmetic, and pediatric dentistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
